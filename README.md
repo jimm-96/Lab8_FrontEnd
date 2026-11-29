@@ -14,8 +14,8 @@ Tiene tres pestañas, cada una conectada a un endpoint real de la API:
 
 | Parte | URL |
 | :--- | :--- |
-| Frontend (Vercel) | `https://<pendiente>.vercel.app` |
-| Backend (Render) | `https://<pendiente>.onrender.com/api/` |
+| Frontend (Vercel) | https://lab8-front-end.vercel.app/ |
+| Backend (Render) | https://lab6-apirestdjango.onrender.com/api/ |
 
 > El backend usa el plan gratuito de Render: si estuvo inactivo, la primera carga puede tardar 30–50 segundos.
 
